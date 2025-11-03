@@ -3,6 +3,10 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Project-specific files
+src/data/embeddings/train/*
+src/data/embeddings/val/*
+
 # C extensions
 *.so
 

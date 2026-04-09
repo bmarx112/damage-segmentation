@@ -10,6 +10,9 @@ src/data/embeddings/val/*
 src/data/BRIGHT/val/*
 src/data/BRIGHT/train/*
 
+src/data/processing/*.tfrecords
+
+.vscode/
 # C extensions
 *.so
 

@@ -7,8 +7,9 @@ __pycache__/
 src/data/embeddings/train/*
 src/data/embeddings/val/*
 
-src/data/BRIGHT/val/*
-src/data/BRIGHT/train/*
+src/data/val/*
+src/data/train/*.tfrecords
+src/data/test/*
 
 src/data/processing/*.tfrecords
 
